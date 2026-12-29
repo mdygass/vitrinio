@@ -112,7 +112,7 @@ footer{text-align:center;color:#69729a;font-size:13px;padding:40px 0 110px}
 <div class="bg"></div><div class="grid-lines"></div>
 <div class="wrap">
 
-<nav><div class="logo"><svg width="36" height="36" viewBox="0 0 64 64" aria-label="Logo Vitrinio" style="flex:none;display:block"><defs><linearGradient id="vlogo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CF6"/><stop offset=".55" stop-color="#EC4899"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#vlogo)"/><rect x="14" y="14" width="36" height="36" rx="7" fill="none" stroke="#fff" stroke-width="4"/><path d="M14 24h36" stroke="#fff" stroke-width="4"/><path d="M24 31l8 11 8-11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Vitrinio</div><div class="navright"><div class="navlinks"><a href="#services">Offres</a><a href="#faq">FAQ</a></div><a class="navbtn" href="#contact">Contact</a></div></nav>
+<nav><div class="logo"><svg width="36" height="36" viewBox="0 0 64 64" aria-label="Logo Vitrinio" style="flex:none;display:block"><defs><linearGradient id="vlogo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CF6"/><stop offset=".55" stop-color="#EC4899"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#vlogo)"/><rect x="14" y="14" width="36" height="36" rx="7" fill="none" stroke="#fff" stroke-width="4"/><path d="M14 24h36" stroke="#fff" stroke-width="4"/><path d="M24 31l8 11 8-11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Vitrinio</div><div class="navright"><div class="navlinks"><a href="#services">Offres</a><a href="#faq">FAQ</a><a href="#rdv">Rendez-vous</a></div><a class="navbtn" href="#contact">Contact</a></div></nav>
 
 <header class="hero">
 <div class="badge"><span class="live"></span>Agence web pour commerces et entreprises</div>
@@ -209,6 +209,27 @@ footer{text-align:center;color:#69729a;font-size:13px;padding:40px 0 110px}
 <div class="q"><h3>Comment se passe le paiement ?</h3><p>Par virement bancaire, après validation du devis.</p></div>
 <div class="q"><h3>Puis-je arrêter une offre mensuelle ?</h3><p>Oui, à tout moment, sans frais et sans justification.</p></div>
 </div>
+</section>
+
+<section id="rdv">
+<h2>Prendre rendez-vous</h2>
+<p class="lead">Remplissez le formulaire, on vous rappelle rapidement pour fixer le rendez-vous.</p>
+<form action="https://formsubmit.co/modygassamakaba@gmail.com" method="POST" style="max-width:640px;margin:24px auto 0;display:grid;gap:14px;text-align:left">
+<input type="hidden" name="_subject" value="Nouvelle demande de rendez-vous - Vitrinio">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://vitrinio.site/?merci=1#rdv">
+<input type="text" name="_honey" style="display:none">
+<input name="Nom" required placeholder="Nom et prénom" style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:inherit">
+<input name="Telephone" type="tel" required placeholder="Téléphone" style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:inherit">
+<input name="email" type="email" placeholder="Email (facultatif)" style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:inherit">
+<select name="Service" required style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:#14142a;color:#fff;font:inherit"><option value="">Service souhaité</option><option>Site web vitrine</option><option>Fiche Google Business</option><option>Avis Google</option><option>Publicités Facebook et Instagram</option><option>Marketing réseaux sociaux</option><option>Boutique Shopify</option><option>Devis pro</option><option>Recherche de collaborations</option><option>Pack Google + Marketing</option><option>Autre</option></select>
+<input name="Date souhaitee" type="datetime-local" required style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:inherit;color-scheme:dark">
+<textarea name="Message" rows="4" placeholder="Votre activité, votre besoin..." style="padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:inherit"></textarea>
+<button type="submit" style="padding:16px;border:0;border-radius:14px;font:inherit;font-weight:700;color:#fff;cursor:pointer;background:linear-gradient(90deg,#F97316,#EC4899)">Envoyer ma demande</button>
+</form>
+<p id="rdv-merci" style="display:none;text-align:center;margin-top:16px;color:#4ade80;font-weight:600">Merci ! Votre demande est bien envoyée, on vous recontacte très vite.</p>
+<script>if(location.search.indexOf('merci=1')>-1){document.getElementById('rdv-merci').style.display='block'}</script>
 </section>
 
 <div class="final" id="contact">
