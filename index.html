@@ -107,7 +107,7 @@ footer{text-align:center;color:#69729a;font-size:13px;padding:40px 0 110px}
 .sticky a{width:100%;max-width:420px;text-align:center;padding:15px;border-radius:16px;font-weight:700;color:#fff;background:linear-gradient(90deg,#f97316,#ec4899);box-shadow:0 12px 30px rgba(0,0,0,.5)}
 @media(min-width:800px){.navlinks{display:flex}.sticky{display:none}footer{padding-bottom:40px}.f1{left:-40px}.f2{right:-40px;top:60px}.float{font-size:13px;padding:12px 14px}}
 </style>
-</head>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#7c3aed"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Vitrinio"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"></head>
 <body>
 <div class="bg"></div><div class="grid-lines"></div>
 <div class="wrap">
@@ -245,5 +245,5 @@ footer{text-align:center;color:#69729a;font-size:13px;padding:40px 0 110px}
 </div>
 
 <div class="sticky"><a href="#contact">Devis gratuit en 1 clic</a></div>
-</body>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js');});}</script></body>
 </html>
